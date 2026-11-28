@@ -8,5 +8,5 @@ __pycache__/
 shared/webcam/webcam.toml
 
 # scaricato dal notebook la prima volta
-video/01-jev/assets/*.mp3
+esperimenti/01-jev/assets/*.mp3
 *.wav
