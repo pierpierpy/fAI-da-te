@@ -31,7 +31,7 @@ Controlla di avere:
 
    ```bash
    git clone https://github.com/pierpierpy/fAI-da-te
-   cd fAI-da-te/video/03-kv-cache
+   cd fAI-da-te/esperimenti/03-kv-cache
    ```
 
 3. Avvia JupyterLab:
@@ -64,7 +64,7 @@ Se hai impostato la variabile `HF_HOME`, la cartella è `$HF_HOME/hub`.
 
 ### Scaricare il modello a mano (facoltativo)
 
-Vuoi scaricare il modello prima di aprire il notebook? Nella cartella `video/03-kv-cache` esegui:
+Vuoi scaricare il modello prima di aprire il notebook? Nella cartella `esperimenti/03-kv-cache` esegui:
 
 ```bash
 uv run hf download mlx-community/Qwen3-4B-4bit

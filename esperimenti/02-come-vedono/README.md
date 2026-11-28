@@ -29,7 +29,7 @@ Controlla di avere:
 
    ```bash
    git clone https://github.com/pierpierpy/fAI-da-te
-   cd fAI-da-te/video/02-come-vedono
+   cd fAI-da-te/esperimenti/02-come-vedono
    ```
 
 3. Avvia JupyterLab:

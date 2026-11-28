@@ -5,14 +5,14 @@ Rispondi nella lingua dell'utente. I README della repo sono in italiano.
 
 ## Cos'è la repo
 
-I progetti dei video YouTube, uno per cartella in `video/`, numerati come i video. Ogni progetto è un notebook Jupyter con un ambiente `uv` suo.
+I progetti dei video YouTube, uno per cartella in `esperimenti/`, numerati come i video. Ogni progetto è un notebook Jupyter con un ambiente `uv` suo.
 
 | Cartella | Notebook | Modelli (da Hugging Face) |
 | --- | --- | --- |
-| `video/01-jev/` | `how-jev-works.ipynb`, `kev-image.ipynb` | `jaredpalmer/kev-0.8b`, `Qwen/Qwen3.5-0.8B-Base`, dataset `jaredpalmer/kev-suites` |
-| `video/02-come-vedono/` | `llm-representation.ipynb` | `Qwen/Qwen3.5-0.8B-Base` |
-| `video/03-kv-cache/` | `prefill-decode.ipynb` | `mlx-community/Qwen3-4B-4bit` (MLX, 4 bit, 2,3 GB) |
-| `video/04-load-test/` | `load-test.ipynb` | nessuno: legge i risultati in `artifacts/` |
+| `esperimenti/01-jev/` | `how-jev-works.ipynb`, `kev-image.ipynb` | `jaredpalmer/kev-0.8b`, `Qwen/Qwen3.5-0.8B-Base`, dataset `jaredpalmer/kev-suites` |
+| `esperimenti/02-come-vedono/` | `llm-representation.ipynb` | `Qwen/Qwen3.5-0.8B-Base` |
+| `esperimenti/03-kv-cache/` | `prefill-decode.ipynb` | `mlx-community/Qwen3-4B-4bit` (MLX, 4 bit, 2,3 GB) |
+| `esperimenti/04-load-test/` | `load-test.ipynb` | nessuno: legge i risultati in `artifacts/` |
 
 Altre cartelle: `shared/webcam/` (server camera, pacchetto `yt-webcam`) e `shared/data/imgs/` (foto di esempio).
 
@@ -35,7 +35,7 @@ git --version
 ## Come avviare (sequenza esatta)
 
 1. Scegli il progetto: `01-jev`, `02-come-vedono`, `03-kv-cache` o `04-load-test`.
-2. Entra nella cartella del progetto: `cd <repo>/video/<progetto>`.
+2. Entra nella cartella del progetto: `cd <repo>/esperimenti/<progetto>`.
 3. Avvia JupyterLab **in background** e non bloccare il terminale:
 
    ```bash
@@ -54,7 +54,7 @@ Per `03-kv-cache` puoi scaricare il modello prima, nella cartella del progetto: 
 - Usa solo `uv`. Non usare `pip install`, `conda` o `python -m venv`.
 - Non modificare `uv.lock` a mano. Non eseguire `uv lock --upgrade` o `uv sync --upgrade` se l'utente non lo chiede.
 - Per cambiare una dipendenza: modifica `pyproject.toml` del progetto, poi `uv lock` in quella cartella e prova il notebook.
-- Kev è bloccato sul commit `5e42a7a03f28134853dd3ff77461457e921e5ec1` in `video/01-jev/pyproject.toml`. Non cambiarlo senza un motivo: il notebook e `src/kev_image.py` dipendono dall'API di quel commit.
+- Kev è bloccato sul commit `5e42a7a03f28134853dd3ff77461457e921e5ec1` in `esperimenti/01-jev/pyproject.toml`. Non cambiarlo senza un motivo: il notebook e `src/kev_image.py` dipendono dall'API di quel commit.
 - `shared/webcam/` è un pacchetto locale (`yt-webcam`), installato in modalità editable da `../../shared/webcam`. Le modifiche valgono per `01-jev` e `02-come-vedono`. `03-kv-cache` e `04-load-test` non usano la webcam.
 
 ## La webcam
@@ -72,7 +72,7 @@ Per `03-kv-cache` puoi scaricare il modello prima, nella cartella del progetto: 
 Esegui un notebook in una copia, **mai in place**:
 
 ```bash
-cd <repo>/video/<progetto>
+cd <repo>/esperimenti/<progetto>
 uv run jupyter nbconvert --to notebook --execute <nome>.ipynb --output-dir /tmp/nb-check --ExecutePreprocessor.timeout=1800
 ```
 
@@ -107,7 +107,7 @@ uv run jupyter nbconvert --to notebook --execute <nome>.ipynb --output-dir /tmp/
 .
 ├── AGENTS.md
 ├── README.md                 indice e avvio rapido (IT)
-├── video/                    un progetto per video, numerato come il video
+├── esperimenti/              un progetto per video, numerato come il video
 │   ├── 01-jev/               pyproject.toml, uv.lock, src/kev_image.py, 2 notebook, README.md
 │   ├── 02-come-vedono/       pyproject.toml, uv.lock, 1 notebook, README.md
 │   ├── 03-kv-cache/          pyproject.toml, uv.lock, 1 notebook, README.md (MLX, senza webcam)
@@ -117,4 +117,4 @@ uv run jupyter nbconvert --to notebook --execute <nome>.ipynb --output-dir /tmp/
     └── webcam/               server camera + client per notebook (yt-webcam)
 ```
 
-`video/01-jev/data` e `video/02-come-vedono/data` sono symlink a `../../shared/data`.
+`esperimenti/01-jev/data` e `esperimenti/02-come-vedono/data` sono symlink a `../../shared/data`.

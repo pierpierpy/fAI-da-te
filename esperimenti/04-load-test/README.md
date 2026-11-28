@@ -37,7 +37,7 @@ Per rifare le misure servono anche un Mac con Apple Silicon (il server), un seco
 
    ```bash
    git clone https://github.com/pierpierpy/fAI-da-te
-   cd fAI-da-te/video/04-load-test
+   cd fAI-da-te/esperimenti/04-load-test
    ```
 
 2. Avvia JupyterLab:
