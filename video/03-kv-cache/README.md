@@ -1,4 +1,6 @@
-# prefill-decode
+# 03 · Perché l'AI ci mette così tanto a rispondere
+
+Il video: https://youtu.be/YrTGT7taiT8
 
 Come un modello di linguaggio scrive una risposta? Il lavoro ha due fasi:
 
@@ -28,8 +30,8 @@ Controlla di avere:
 2. Scarica la repo ed entra nella cartella:
 
    ```bash
-   git clone https://github.com/pierpierpy/smanettiamo
-   cd smanettiamo/prefill-decode
+   git clone https://github.com/pierpierpy/fAI-da-te
+   cd fAI-da-te/video/03-kv-cache
    ```
 
 3. Avvia JupyterLab:
@@ -57,12 +59,12 @@ Il download avviene una sola volta. Hugging Face salva il modello in questa cart
 ~/.cache/huggingface/hub/models--mlx-community--Qwen3-4B-4bit
 ```
 
-Gli avvii dopo leggono il modello da questa cartella. Anche `jev-like` e `llm-representation` salvano i loro modelli in `~/.cache/huggingface/hub`.
+Gli avvii dopo leggono il modello da questa cartella. Anche `01-jev` e `02-come-vedono` salvano i loro modelli in `~/.cache/huggingface/hub`.
 Se hai impostato la variabile `HF_HOME`, la cartella è `$HF_HOME/hub`.
 
 ### Scaricare il modello a mano (facoltativo)
 
-Vuoi scaricare il modello prima di aprire il notebook? Nella cartella `prefill-decode` esegui:
+Vuoi scaricare il modello prima di aprire il notebook? Nella cartella `video/03-kv-cache` esegui:
 
 ```bash
 uv run hf download mlx-community/Qwen3-4B-4bit

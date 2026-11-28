@@ -5,8 +5,8 @@ __pycache__/
 .DS_Store
 
 # configurazione locale della webcam (copia webcam.example.toml)
-webcam/webcam.toml
+shared/webcam/webcam.toml
 
 # scaricato dal notebook la prima volta
-jev-like/assets/*.mp3
+video/01-jev/assets/*.mp3
 *.wav

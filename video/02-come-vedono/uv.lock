@@ -1126,7 +1126,7 @@ requires-dist = [
     { name = "torch", specifier = ">=2.6,<2.9" },
     { name = "torchvision", specifier = ">=0.21,<0.24" },
     { name = "transformers", specifier = ">=5.17,<6" },
-    { name = "yt-webcam", extras = ["opencv"], editable = "../webcam" },
+    { name = "yt-webcam", extras = ["opencv"], editable = "../../shared/webcam" },
 ]
 
 [[package]]
@@ -2488,7 +2488,7 @@ wheels = [
 [[package]]
 name = "yt-webcam"
 version = "0.1.0"
-source = { editable = "../webcam" }
+source = { editable = "../../shared/webcam" }
 dependencies = [
     { name = "pillow" },
 ]

@@ -31,4 +31,4 @@ py-modules = ["kev_image"]
 
 [tool.uv.sources]
 kev = { git = "https://github.com/jaredpalmer/kev", rev = "5e42a7a03f28134853dd3ff77461457e921e5ec1" }
-yt-webcam = { path = "../webcam", editable = true }
+yt-webcam = { path = "../../shared/webcam", editable = true }

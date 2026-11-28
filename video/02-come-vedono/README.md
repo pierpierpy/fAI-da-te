@@ -1,4 +1,6 @@
-# llm-representation
+# 02 · Come "vedono" i modelli di AI
+
+Il video: https://youtu.be/sM4JRACbMVI
 
 Come "vedono" i modelli di linguaggio?
 Guardiamo dentro un modello piccolo ([Qwen3.5-0.8B-Base](https://huggingface.co/Qwen/Qwen3.5-0.8B-Base)):
@@ -26,8 +28,8 @@ Controlla di avere:
 2. Scarica la repo ed entra nella cartella:
 
    ```bash
-   git clone https://github.com/pierpierpy/smanettiamo
-   cd smanettiamo/llm-representation
+   git clone https://github.com/pierpierpy/fAI-da-te
+   cd fAI-da-te/video/02-come-vedono
    ```
 
 3. Avvia JupyterLab:
@@ -84,4 +86,4 @@ Non hai una camera? Non devi fare niente. Se `start()` non riesce, il notebook s
 ## Per chi vuole sapere di più
 
 - Le librerie e le loro versioni sono in `pyproject.toml` e `uv.lock`. Non modificare `uv.lock` a mano.
-- Il server webcam è nella cartella `../webcam/`. Il progetto lo installa da solo.
+- Il server webcam è nella cartella `../../shared/webcam/`. Il progetto lo installa da solo.

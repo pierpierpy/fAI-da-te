@@ -21,4 +21,4 @@ dependencies = [
 package = false
 
 [tool.uv.sources]
-yt-webcam = { path = "../webcam", editable = true }
+yt-webcam = { path = "../../shared/webcam", editable = true }

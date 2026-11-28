@@ -1,21 +1,26 @@
-# smanettiamo
+# fAI-da-te
 
-Questa repo contiene i progetti dei miei video su YouTube.
-Ogni progetto è un notebook Jupyter. Apri il notebook, esegui le celle e guarda cosa succede.
+I progetti dei miei video su YouTube, uno per video. Ogni progetto è un notebook Jupyter: apri il notebook, esegui le celle e guarda cosa succede.
 
-| Cartella | Di cosa parla | Notebook |
-| --- | --- | --- |
-| [`jev-like/`](jev-like/README.md) | Come funziona JEV. Usiamo Kev, un modello piccolo che prende decisioni. Nella seconda parte Kev guarda una webcam e capisce se stai usando il telefono. | `how-jev-works.ipynb`, `kev-image.ipynb` |
-| [`llm-representation/`](llm-representation/README.md) | Come "vedono" i modelli di linguaggio. Guardiamo cosa succede dentro il modello con un testo e con una foto. | `llm-representation.ipynb` |
-| [`load-test/`](load-test/README.md) | Quante persone può servire un Mac che esegue un modello, tutte insieme? Facciamo un load test: da 1 a 16 richieste in parallelo, e misuriamo il tempo del primo token e la velocità per ogni utente. | `load-test.ipynb` |
-| [`prefill-decode/`](prefill-decode/README.md) | Come un modello scrive una risposta. Prima legge tutto il prompt (prefill), poi scrive un token alla volta (decode). Guardiamo la KV cache, la velocità e le richieste in parallelo. | `prefill-decode.ipynb` |
+| Video | Di cosa parla | Cartella | Notebook |
+| --- | --- | --- | --- |
+| [01 · JEV ha capito che non sono spazzatura](https://youtu.be/4q1LIqn7lTs) | Come funziona JEV. Usiamo Kev, un modello piccolo che prende decisioni. Nella seconda parte Kev guarda una webcam e capisce se stai usando il telefono. | [`video/01-jev/`](video/01-jev/README.md) | `how-jev-works.ipynb`, `kev-image.ipynb` |
+| [02 · Come "vedono" i modelli di AI](https://youtu.be/sM4JRACbMVI) | Come "vedono" i modelli di linguaggio. Guardiamo cosa succede dentro il modello con un testo e con una foto. | [`video/02-come-vedono/`](video/02-come-vedono/README.md) | `llm-representation.ipynb` |
+| [03 · Perché l'AI ci mette così tanto a rispondere](https://youtu.be/YrTGT7taiT8) | Come un modello scrive una risposta. Prima legge tutto il prompt (prefill), poi scrive un token alla volta (decode). Guardiamo la KV cache, la velocità e le richieste in parallelo. | [`video/03-kv-cache/`](video/03-kv-cache/README.md) | `prefill-decode.ipynb` |
+| [04 · Quanti utenti regge un'AI in locale](https://youtu.be/rmtWDlBWdiM) | Quante persone può servire un Mac che esegue un modello, tutte insieme? Un load test: da 1 a 16 richieste in parallelo, con il tempo del primo token e la velocità per ogni utente. | [`video/04-load-test/`](video/04-load-test/README.md) | `load-test.ipynb` |
+
+```
+fAI-da-te/
+├── video/      un progetto per video, numerato come il video
+└── shared/     foto di esempio (data/) e server della webcam (webcam/), usati da più progetti
+```
 
 ## Cosa serve
 
 - Un Mac con chip Apple Silicon (M1 o più nuovo). I notebook usano la GPU del Mac (`mps` con PyTorch, oppure MLX).
 - Una connessione a internet. Il primo avvio scarica i modelli da Hugging Face. Servono alcuni GB di spazio libero.
 - [`uv`](https://docs.astral.sh/uv/) e `git`.
-- Una camera: facoltativa. Senza camera usi le foto nella cartella `data/imgs/`.
+- Una camera: facoltativa. Senza camera usi le foto nella cartella `shared/data/imgs/`.
 
 Installa `uv` e `git` con Homebrew:
 
@@ -30,8 +35,8 @@ Usi il terminale solo due volte. Poi lavori nel notebook.
 1. Scarica la repo ed entra nella cartella del progetto che vuoi provare:
 
    ```bash
-   git clone https://github.com/pierpierpy/smanettiamo
-   cd smanettiamo/jev-like        # oppure: smanettiamo/llm-representation o smanettiamo/prefill-decode
+   git clone https://github.com/pierpierpy/fAI-da-te
+   cd fAI-da-te/video/01-jev        # oppure: video/02-come-vedono, video/03-kv-cache, video/04-load-test
    ```
 
 2. Avvia JupyterLab:
@@ -48,7 +53,7 @@ Per i dettagli, leggi il README del progetto.
 
 ## Webcam
 
-La camera serve solo nelle sezioni "live" di `jev-like` e `llm-representation`. Il notebook la avvia da solo con `webcam.start()`.
+La camera serve solo nelle sezioni "live" di `01-jev` e `02-come-vedono`. Il notebook la avvia da solo con `webcam.start()`.
 Non devi usare il terminale per questo.
 
 - Camera del Mac: `start()`. macOS chiede il permesso la prima volta.

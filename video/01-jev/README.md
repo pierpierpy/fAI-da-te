@@ -1,4 +1,6 @@
-# jev-like
+# 01 · JEV ha capito che non sono spazzatura
+
+Il video: https://youtu.be/4q1LIqn7lTs
 
 Come funziona JEV. Usiamo [Kev](https://github.com/jaredpalmer/kev): un modello piccolo che prende decisioni.
 Poi diamo gli occhi a Kev e lo colleghiamo a una webcam.
@@ -25,8 +27,8 @@ Controlla di avere:
 2. Scarica la repo ed entra nella cartella:
 
    ```bash
-   git clone https://github.com/pierpierpy/smanettiamo
-   cd smanettiamo/jev-like
+   git clone https://github.com/pierpierpy/fAI-da-te
+   cd fAI-da-te/video/01-jev
    ```
 
 3. Avvia JupyterLab:

@@ -1,4 +1,6 @@
-# load-test
+# 04 · Quanti utenti regge un'AI in locale
+
+Il video: https://youtu.be/rmtWDlBWdiM
 
 Quante persone può servire un Mac che esegue un modello di linguaggio, tutte insieme? In questo progetto facciamo un **load test**: mandiamo al modello 1, 2, 4, 8, 10 e 16 richieste in parallelo e misuriamo cosa cambia per ogni utente.
 
@@ -34,8 +36,8 @@ Per rifare le misure servono anche un Mac con Apple Silicon (il server), un seco
 1. Scarica la repo ed entra nella cartella:
 
    ```bash
-   git clone https://github.com/pierpierpy/smanettiamo
-   cd smanettiamo/load-test
+   git clone https://github.com/pierpierpy/fAI-da-te
+   cd fAI-da-te/video/04-load-test
    ```
 
 2. Avvia JupyterLab:
