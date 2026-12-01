@@ -14,7 +14,7 @@ I progetti dei video YouTube, uno per cartella in `esperimenti/`, numerati come 
 | `esperimenti/03-kv-cache/` | `prefill-decode.ipynb` | `mlx-community/Qwen3-4B-4bit` (MLX, 4 bit, 2,3 GB) |
 | `esperimenti/04-load-test/` | `load-test.ipynb` | nessuno: legge i risultati in `artifacts/` |
 
-Altre cartelle: `shared/`, con tutto quello che serve a più esperimenti e che cresce con i video. Oggi contiene `shared/webcam/` (server camera, pacchetto `yt-webcam`) e `shared/data/imgs/` (foto di esempio).
+Altre cartelle: `shared/`, con quello che serve a più esperimenti.
 
 ## Regola principale
 
@@ -107,14 +107,8 @@ uv run jupyter nbconvert --to notebook --execute <nome>.ipynb --output-dir /tmp/
 .
 ├── AGENTS.md
 ├── README.md                 indice e avvio rapido (IT)
-├── esperimenti/              un progetto per video, numerato come il video
-│   ├── 01-jev/               pyproject.toml, uv.lock, src/kev_image.py, 2 notebook, README.md
-│   ├── 02-come-vedono/       pyproject.toml, uv.lock, 1 notebook, README.md
-│   ├── 03-kv-cache/          pyproject.toml, uv.lock, 1 notebook, README.md (MLX, senza webcam)
-│   └── 04-load-test/         pyproject.toml, uv.lock, 1 notebook, artifacts/ (risultati), README.md
+├── esperimenti/              un progetto per video, NN-nome/, numerato come il video: l'elenco è la tabella del README.md
 └── shared/                   quello che serve a più esperimenti
-    ├── data/imgs/            foto di esempio
-    └── webcam/               server camera + client per notebook (yt-webcam)
 ```
 
 `esperimenti/01-jev/data` e `esperimenti/02-come-vedono/data` sono symlink a `../../shared/data`.

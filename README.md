@@ -12,7 +12,7 @@ I progetti dei miei video su YouTube, uno per video. Ogni progetto è un noteboo
 ```
 fAI-da-te/
 ├── esperimenti/  un progetto per video, numerato come il video
-└── shared/     tutto quello che serve a più esperimenti; oggi le foto di esempio (data/) e il server della webcam (webcam/)
+└── shared/     quello che serve a più esperimenti
 ```
 
 ## Cosa serve
